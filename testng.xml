@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Automation Suite">
+	<test name="All Module Test">
+		<classes>
+			<class name="com.example.automationtestingbasics.UserLoginTest" />
+			<class name="com.example.automationtestingbasics.RadioButtonAndCheckboxTest" />
+			<class name="com.example.automationtestingbasics.DropDownMenuTest" />
+			<class name="com.example.automationtestingbasics.FileHandlingTest" />
+			<class name="com.example.automationtestingbasics.DatePickerTest" />
+			<class name="com.example.automationtestingbasics.BaseTest" />
+		</classes>
+	</test>
+</suite>

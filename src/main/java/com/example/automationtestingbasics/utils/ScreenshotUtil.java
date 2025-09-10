@@ -1,0 +1,33 @@
+package com.example.automationtestingbasics.utils;
+
+import java.io.File;
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Paths;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
+import org.openqa.selenium.WebDriver;
+
+public class ScreenshotUtil {
+
+    public static String takeScreenshot(WebDriver driver, String testName) throws IOException {
+        TakesScreenshot ts = (TakesScreenshot) driver;
+        File source = ts.getScreenshotAs(OutputType.FILE);
+
+        String date = new SimpleDateFormat("yyyy-MM-dd").format(new Date());
+        String dir = "screenshots/" + date + "/";
+        Files.createDirectories(Paths.get(dir));
+
+        String fileName = testName + "_" + new SimpleDateFormat("HHmmssSSS").format(new Date()) + ".png";
+        File destination = new File(dir + fileName);
+
+        Files.copy(source.toPath(), destination.toPath());
+
+        System.out.println("Screenshot saved: " + destination.getAbsolutePath());
+
+        return destination.getAbsolutePath();
+    }
+}

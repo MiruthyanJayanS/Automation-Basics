@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-04T10:09:25 IST" name="Default suite" finished-at="2025-09-04T10:09:34 IST" duration-ms="9131">
+    <groups>
+    </groups>
+    <test started-at="2025-09-04T10:09:25 IST" name="Default test" finished-at="2025-09-04T10:09:34 IST" duration-ms="9131">
+      <class name="com.example.automationtestingbasics.UserLoginTest">
+        <test-method is-config="true" signature="setupExtent()[pri:0, instance:com.example.automationtestingbasics.UserLoginTest@61322f9d]" started-at="2025-09-04T10:09:25 IST" name="setupExtent" finished-at="2025-09-04T10:09:25 IST" duration-ms="225" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupExtent -->
+        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:com.example.automationtestingbasics.UserLoginTest@61322f9d]" started-at="2025-09-04T10:09:25 IST" name="setUpDriver" finished-at="2025-09-04T10:09:28 IST" duration-ms="2322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpDriver -->
+        <test-method is-config="true" signature="initPageObjects()[pri:0, instance:com.example.automationtestingbasics.UserLoginTest@61322f9d]" started-at="2025-09-04T10:09:28 IST" name="initPageObjects" finished-at="2025-09-04T10:09:28 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPageObjects -->
+        <test-method signature="testFormSubmission()[pri:0, instance:com.example.automationtestingbasics.UserLoginTest@61322f9d]" started-at="2025-09-04T10:09:28 IST" name="testFormSubmission" finished-at="2025-09-04T10:09:34 IST" duration-ms="6578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFormSubmission -->
+        <test-method is-config="true" signature="tearDownDriver()[pri:0, instance:com.example.automationtestingbasics.UserLoginTest@61322f9d]" started-at="2025-09-04T10:09:34 IST" name="tearDownDriver" finished-at="2025-09-04T10:09:34 IST" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownDriver -->
+        <test-method is-config="true" signature="tearDownExtent()[pri:0, instance:com.example.automationtestingbasics.UserLoginTest@61322f9d]" started-at="2025-09-04T10:09:34 IST" name="tearDownExtent" finished-at="2025-09-04T10:09:35 IST" duration-ms="311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownExtent -->
+      </class> <!-- com.example.automationtestingbasics.UserLoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
